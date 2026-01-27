@@ -4,7 +4,7 @@ let nextBtn = document.getElementById("nextBtn");
 let timerEl = document.getElementById("timer");
 let progress = document.getElementById("progress");
 
-let index = 0;
+let index = 0;// index
 let result = 0;
 let timeLeft = 20;
 let timer;
