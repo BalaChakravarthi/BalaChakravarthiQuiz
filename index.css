@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #5f8f88;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* APP CONTAINER */
+.app {
+  width: 360px;
+  background: #f2f4f6;
+  border-radius: 25px;
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progress {
+  color: #555;
+  font-weight: 600;
+}
+
+/* TIMER */
+.timer-circle {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #2f6f67;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-circle span {
+  font-weight: bold;
+  color: #2f6f67;
+}
+
+/* QUESTION CARD */
+.card {
+  background: white;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* OPTIONS */
+.options label {
+  display: flex;
+  align-items: center;
+  background: #f5f6f7;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.options input {
+  margin-right: 10px;
+}
+
+/* SELECTED OPTION */
+.options input:checked + span {
+  color: #2f6f67;
+  font-weight: bold;
+}
+
+/* NEXT BUTTON */
+#nextBtn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #2f6f67;
+  color: white;
+  font-size: 16px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+#nextBtn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
